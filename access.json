@@ -1,7 +1,9 @@
 {
-  "schemaVersion": 1,
-  "defaultPolicy": "ALLOW_BY_DEFAULT",
-  "adminDeviceIds": [],
-  "downloadLink": "https://github.com/nguyentaituan1905-prog/Saleassist_Tuanlog-release/releases/latest/download/SaleAssist-latest.apk",
-  "users": {}
+    "schemaVersion": 1,
+    "defaultPolicy": "REQUIRE_APPROVAL",
+    "adminDeviceIds": [
+        "SA-07E4-06D3"
+    ],
+    "downloadLink": "https://github.com/nguyentaituan1905-prog/Saleassist_Tuanlog-release/releases/latest/download/SaleAssist-latest.apk",
+    "users": {}
 }
