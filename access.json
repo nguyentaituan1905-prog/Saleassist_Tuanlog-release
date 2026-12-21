@@ -5,5 +5,14 @@
         "SA-07E4-06D3"
     ],
     "downloadLink": "https://github.com/nguyentaituan1905-prog/Saleassist_Tuanlog-release/releases/latest/download/SaleAssist-latest.apk",
-    "users": {}
+    "users": {
+        "SA-154B-4B1A": {
+            "deviceId": "SA-154B-4B1A",
+            "label": "DarkNam",
+            "status": "ACTIVE",
+            "expiresAtMs": 0,
+            "reason": "",
+            "updatedAtMs": 1797819654584
+        }
+    }
 }
